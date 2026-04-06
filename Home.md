@@ -2,7 +2,7 @@ Welcome to the Xplayer2 wiki!
 
 ## Building
 
-I use WSL2 (Ubuntu) with Android Studio emulator on windows.
+I use WSL2 (Ubuntu) on Windows.
 
 Fetch the repository as `git clone --recurse-submodules https://github.com/joric/Xplayer2.git`
 
@@ -24,5 +24,6 @@ code .
 ./gradlew :app:assembleDebug --stacktrace
 ```
 
+Use emulator on Windows from Android Studo -> More Actions -> Virtual Device Manager -> Create Device -> Google TV (Android 12).
 
 
