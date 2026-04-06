@@ -6,6 +6,10 @@ Welcome to the Xplayer2 wiki! This is the XPlayer2 fork for Android TV to suppor
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
+## TODO
+
+* Use exclusively Leanback views maybe?
+
 ## Building
 
 I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in path.
