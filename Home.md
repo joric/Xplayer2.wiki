@@ -10,10 +10,10 @@ Welcome to the Xplayer2 wiki! This is the XPlayer2 fork for Android TV to suppor
 
 I use WSL2 (Ubuntu) on Windows.
 
-Fetch the repository as `git clone --recurse-submodules https://github.com/joric/Xplayer2.git`
-
 ```sh
+wsl --install -d Ubuntu --location E:\WSL\Ubuntu
 sudo apt update
+git clone --recurse-submodules https://github.com/joric/Xplayer2.git
 mkdir -p ~/Android/cmdline-tool
 wget https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
 sudo apt install unzip
