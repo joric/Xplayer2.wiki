@@ -8,7 +8,7 @@ Welcome to the Xplayer2 wiki! This is the XPlayer2 fork for Android TV to suppor
 
 ## TODO
 
-* Use exclusively Leanback views maybe? Pretty sure you can navigate views without keycode handlers.
+* Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
 
 ## Building
 
