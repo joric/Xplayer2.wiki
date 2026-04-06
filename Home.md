@@ -34,3 +34,17 @@ Then apk install [apk] will install and run on windows simulator.
 
 `code.` in WSL prompt installs VS Studio. Then install Android Launcher and use Ctrl+Shift+P, Run & Stream Logs.
 
+To build using Github actions you would need secrets (you don't need a Play Store account).
+```
+ANDROID_KEYSTORE_BASE64
+ANDROID_KEYSTORE_PASSWORD
+ANDROID_KEY_ALIAS
+ANDROID_KEY_PASSWORD
+```
+
+To generate a key:
+`keytool -genkey -v -keystore my-release-keystore.jks -alias key-alias -keyalg RSA -keysize 2048 -validity 100000`
+
+Then Base64 it with base64 -w0 my-release-keystore.jks and use as secret.
+Keystore and key passwords are matching. key alias is in keytool parameters.
+Then use repository settings to add secrets.
