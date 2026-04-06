@@ -1,4 +1,4 @@
-Welcome to the Xplayer2 wiki! This is the [XPlayer2](https://github.com/Xandir150/Xplayer2/) fork for Android TV to support D-Pad.
+Welcome to the Xplayer2 wiki! This is the [XPlayer2](https://github.com/Xandir150/Xplayer2/) fork for Android TV that supports D-Pad.
 
 XPlayer2 is essentially the only good Android player with OU-SBS conversion (there's also [DDDPlayer](https://github.com/usmanec/dddplayer) for Cardboard VR).
 
