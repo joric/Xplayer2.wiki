@@ -47,4 +47,4 @@ To generate a key:
 
 Then Base64 it with base64 -w0 my-release-keystore.jks and use as secret.
 Keystore and key passwords are matching. key alias is in keytool parameters.
-Then use repository settings to add secrets.
+Then use repository settings to add secrets. Then just git tag v1.0.6-dev && git push origin --tags.
