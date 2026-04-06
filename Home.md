@@ -12,7 +12,7 @@ XPlayer2 is essentially the only good Android player with OU-SBS conversion (the
 
 ## Building
 
-I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in path.
+I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in paths.
 
 ```sh
 wsl --install -d Ubuntu --location E:\WSL\Ubuntu
