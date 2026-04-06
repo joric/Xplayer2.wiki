@@ -8,7 +8,7 @@ Welcome to the Xplayer2 wiki! This is the XPlayer2 fork for Android TV to suppor
 
 ## Building
 
-I use WSL2 (Ubuntu) on Windows.
+I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in path.
 
 ```sh
 wsl --install -d Ubuntu --location E:\WSL\Ubuntu
