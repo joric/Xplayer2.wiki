@@ -3,7 +3,7 @@ Welcome to the Xplayer2 wiki!
 This is a fork for Android TV to support D-Pad, maybe there will be a PR some day.
 
 * Original repository: https://github.com/Xandir150/Xplayer2
-* The fork: https://github.com/joric/Xplayer2/tree/android-tv
+* The fork (staging tree): https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
 ## Building
