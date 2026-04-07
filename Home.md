@@ -20,6 +20,9 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 
 I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in paths.
 
+<details>
+<summary>Console commands (click to expand)</summary>
+
 ```sh
 wsl --install -d Ubuntu --location E:\WSL\Ubuntu
 sudo apt update
@@ -39,6 +42,7 @@ cd ~/Xplayer2/
 code .
 ./gradlew :app:assembleDebug --stacktrace
 ```
+</details>
 
 Use emulator on Windows from Android Studo -> More Actions -> Virtual Device Manager -> Create Device -> Google TV (Android 12).
 Add to wslconfig:
