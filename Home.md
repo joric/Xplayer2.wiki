@@ -4,10 +4,11 @@ Welcome to the Xplayer2 wiki! This is the a wiki about [XPlayer2](https://github
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
-XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion.
+XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion. There are other players worth noticing:
 
-* There's also [DDDPlayer](https://github.com/usmanec/dddplayer) on GitHub but it was made for Cardboard VR.
-* There's also [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) (closed source, not on Google Play).
+* [DDDPlayer](https://github.com/usmanec/dddplayer) on GitHub but it was made for Cardboard VR.
+* [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) (closed source, not on Google Play).
+* [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) (also supports OU/SBS).
 
 ## TODO
 
