@@ -135,9 +135,7 @@ vec4 hook() {
     }
 }
 ```
-But they are somehow slower than vf filters so just use vf filters instead. They say vf filters work on GPU:
-
-* `mpv.conf`:
+But they are somehow slower than vf filters so just use vf filters instead. They say vf filters work on GPU (put into `mpv.conf`):
 
 ```sh
 hwdec=mediacodec
