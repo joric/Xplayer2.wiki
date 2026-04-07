@@ -136,7 +136,7 @@ vec4 hook() {
     return vec4(1.0 - color.rgb, color.a);
 }
 ```
-But they are somehow slower than vf filters so use vf filters instead.
+But they are somehow slower than vf filters so use vf filters instead. They say vf filters work on GPU.
 
 </details>
 
