@@ -41,6 +41,10 @@ sudo apt install openjdk-17-jdk -y
 sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0" "ndk;27.0.12077973" "emulator"
 sdkmanager --licenses
 cd ~/Xplayer2/
+curl -L -o viture_sdk.tar.xz https://static.viture.dev/external-file/sdk/viture_android_sdk_v1.0.7.tar.xz
+tar -xf viture_sdk.tar.xz
+mkdir -p app/libs
+cp aar/VITURE-SDK-1.0.7.aar app/libs/
 ```
 </details>
 
