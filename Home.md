@@ -50,7 +50,7 @@ Add this to Windows ~/.wslconfig to see emulator adb over network:
 networkingMode=mirrored
 ```
 
-Install visual studio using `code .` in WSL console. Then install Android Launcher extension and use Ctrl+Shift+P, `Run & Stream Logs`.
+Install VSCode using `code .` in WSL console. Then install Android Launcher extension and use Ctrl+Shift+P, `Run & Stream Logs`.
 
 You can run it with all the messages to build manually, from VSCode terminal:
 
