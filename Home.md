@@ -4,10 +4,6 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
-## Other players
-
-XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion. There are other players worth noticing: [DDDPlayer](https://github.com/usmanec/dddplayer) (Cardboard VR), [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) (closed source), [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) (rather old), [iPlay VR Player](https://play.google.com/store/apps/details?id=com.panagola.app.iplay).
-
 ## Pictures
 
 ![Screenshot 2026-04-07 143956](https://github.com/user-attachments/assets/d0419b50-cc78-4cd7-b9de-c078cfdb5b54)
@@ -85,3 +81,12 @@ public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
     }
 }
 ```
+
+## Other players
+
+XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion. There are other players worth noticing:
+
+* [DDDPlayer](https://github.com/usmanec/dddplayer) - plays OU, primitive, made for fisheye Cardboard VR, open source
+* [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) - plays OU, grey frame around the screen, no seeking with keyboard
+* [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) a lot of input formats but no keyboard support at all, made with Unity
+* [iPlay VR Player](https://play.google.com/store/apps/details?id=com.panagola.app.iplay) - SBS only, no keyboard support
