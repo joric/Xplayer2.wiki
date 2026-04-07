@@ -146,5 +146,5 @@ video-aspect-override=0.5
 
 ## References
 
-* Original repository: https://github.com/Xandir150/Xplayer2
+* Parent repository: https://github.com/Xandir150/Xplayer2
 * Realtime 3D conversion: [2D-to-3D-SBS-Converter](https://github.com/PointerSoftware/2D-to-3D-SBS-Converter.git), [Deep3D](https://replicate.com/lucataco/deep3d?input=docker), [Depth Surge 3D](https://github.com/Tok/depth-surge-3d), [Owl3D](https://www.owl3d.com/)
