@@ -16,6 +16,7 @@ XPlayer2 is essentially the only good open-source Android player with OU-SBS con
 ## TODO
 
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
+* Integrating 2D/3D hardware switch from the new [VITURE SDK](https://www.viture.com/developer/glasses-sdk/glasses) (xr_device_provider_set_display_mode)
 
 ## Building
 
