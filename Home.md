@@ -11,7 +11,7 @@ XPlayer2 is essentially the only good open-source Android player with OU-SBS con
 ## Pictures
 
 ![xplayer2](https://github.com/user-attachments/assets/3fa3f630-3b8c-4182-b0cc-233d9388af0e)
-<br>_Besides OU-SBS conversion, XPlayer2 also supports unevenly clipped letterboxed OU videos (Shift button to fix the image)._
+<br>_Besides OU-SBS conversion, XPlayer2 also supports unevenly clipped letterbox OU videos (Shift button to fix the image)._
 
 ## TODO
 
