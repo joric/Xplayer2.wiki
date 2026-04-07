@@ -41,14 +41,13 @@ sdkmanager --licenses
 cd ~/Xplayer2/
 code .
 ```
+</details>
 
 In VSCode terminal, run:
 
 ```sh
 ./gradlew :app:assembleDebug --stacktrace
 ```
-
-</details>
 
 Use emulator on Windows from Android Studo -> More Actions -> Virtual Device Manager -> Create Device -> Google TV (Android 12).
 Add to wslconfig:
