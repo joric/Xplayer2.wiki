@@ -44,7 +44,7 @@ code .
 </details>
 
 Use emulator on Windows from Android Studo -> More Actions -> Virtual Device Manager -> Create Device -> Google TV (Android 12).
-Add to this wslconfig to see emulator adb over network:
+Add this to Windows ~/.wslconfig to see emulator adb over network:
 
 ```sh
 [wsl2]
