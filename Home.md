@@ -43,12 +43,6 @@ code .
 ```
 </details>
 
-In VSCode terminal, run:
-
-```sh
-./gradlew :app:assembleDebug --stacktrace
-```
-
 Use emulator on Windows from Android Studo -> More Actions -> Virtual Device Manager -> Create Device -> Google TV (Android 12).
 Add to wslconfig:
 
@@ -56,9 +50,14 @@ Add to wslconfig:
 [wsl2]
 networkingMode=mirrored
 ```
-Then apk install [apk] will install and run on windows simulator.
 
 `code.` in WSL prompt installs VS Studio. Then install Android Launcher and use Ctrl+Shift+P, `Run & Stream Logs`.
+
+You can run it with all the messages to build manually, from VSCode terminal:
+
+```sh
+./gradlew :app:assembleDebug --stacktrace
+```
 
 To build using Github actions you would need secrets (you don't need a Play Store account).
 ```
