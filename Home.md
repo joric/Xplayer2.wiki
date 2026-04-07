@@ -130,10 +130,16 @@ Example glsl file (you would need ADB to push it to the accessible path:
 ```glsl
 //!HOOK MAIN
 //!BIND HOOKED
-//!DESC Test: Invert Colors
+//!DESC OU to SBS (simple)
 vec4 hook() {
-    vec4 color = HOOKED_tex(HOOKED_pos);
-    return vec4(1.0 - color.rgb, color.a);
+    vec2 pos = HOOKED_pos;
+    if (pos.x < 0.5) {
+        vec2 uv = vec2(pos.x * 2.0, pos.y * 0.5);
+        return HOOKED_tex(uv);
+    } else {
+        vec2 uv = vec2((pos.x - 0.5) * 2.0, 0.5 + pos.y * 0.5);
+        return HOOKED_tex(uv);
+    }
 }
 ```
 But they are somehow slower than vf filters so use vf filters instead. They say vf filters work on GPU.
