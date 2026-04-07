@@ -74,7 +74,7 @@ VITURE SDK supports 2D/3D switching. You don't have to download the latest one, 
 * https://first.viture.com/developer/viture-sdk-for-android (old SDK)
 * https://www.viture.com/developer (new SDK, wants email)
 
-Read the documentation on how to include the SDK in your project. It's pretty easy. The JAVA call you want is:
+Read the documentation on how to implement 2D/3D switching in your project. It's pretty easy. The call you want is:
 
 ```java
         binding.switch3d.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
