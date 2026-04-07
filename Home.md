@@ -16,7 +16,6 @@ XPlayer2 is essentially the only good open-source Android player with OU-SBS con
 ## TODO
 
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
-* Integrating 2D/3D hardware switch from the new [VITURE SDK](https://www.viture.com/developer) for Android (xr_device_provider_set_display_mode).
 
 ## Building
 
@@ -69,12 +68,21 @@ Then use repository settings to add secrets. Then just git tag v1.0.6-dev && git
 
 ## VITURE
 
-Figures even the older SDK supported 2D/3D switching. Redistribution terms are 
+VITURE SDK supports 2D/3D switching. You don't have to download the latest one, 1.0.1 seems buggy, 1.0.7 is good:
 
-* https://first.viture.com/developer/viture-sdk-for-android
-* https://www.viture.com/developer
+* https://static.viture.dev/external-file/sdk/viture_android_sdk_v1.0.7.tar.xz (direct link)
+* https://first.viture.com/developer/viture-sdk-for-android (old SDK)
+* https://www.viture.com/developer (new SDK, wants email)
 
-Direct links (1.0.1 should be enough for 2D/3D switching, according to documentation):
+Read the documentation on how to include the SDK in your project. It's pretty easy. The JAVA call you want is:
 
-* https://static.viture.dev/external-file/sdk/viture_one_android_sdk_1.0.1.tar.xz
-
+```java
+        binding.switch3d.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
+                if (mSdkInitSuccess == Constants.ERROR_INIT_SUCCESS) {
+                    mArManager.set3D(b);
+                }
+            }
+        });
+```
