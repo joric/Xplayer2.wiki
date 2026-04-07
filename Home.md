@@ -116,6 +116,7 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 
 <details>
 <summary>MPV Settings (click to expand)</summary>
+
 Add this to mpv.conf (extended settings menu) for OU to SBS conversion:
 ```sh
 hwdec=mediacodec
@@ -137,6 +138,7 @@ vec4 hook() {
 }
 ```
 But they are somehow slower than vf filters so use vf filters instead.
+
 </details>
 
 ## References
