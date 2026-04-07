@@ -9,7 +9,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
 * Show 3d movies as 2d (currently button only toggles hardware 3d mode for the VITURE glasses).
 * 3d UI support in 3d mode (double seekbar, all the buttons and everything).
-* Real-time 2d to 3d conversion for the movies, a-la Immersive 3D ([2D-to-3D-SBS-Converter](https://github.com/PointerSoftware/2D-to-3D-SBS-Converter.git), [Deep3D](https://replicate.com/lucataco/deep3d?input=docker), [Depth Surge 3D](https://github.com/Tok/depth-surge-3d)).
+* Real-time 2d to 3d conversion for the movies, a-la Immersive 3D.
 
 ## Pictures
 
@@ -96,3 +96,7 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 * [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) - plays OU as SBS, grey frame around the screen, lacks keyboard support (no seeking with the keyboard).
 * [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) - plays OU as SBS, a lot of formats and buttons, but no keyboard support at all, made with Unity.
 * [iPlay VR Player](https://play.google.com/store/apps/details?id=com.panagola.app.iplay) - SBS only, no keyboard support.
+
+## References
+
+* Realtime 3D conversion:  ([2D-to-3D-SBS-Converter](https://github.com/PointerSoftware/2D-to-3D-SBS-Converter.git), [Deep3D](https://replicate.com/lucataco/deep3d?input=docker), [Depth Surge 3D](https://github.com/Tok/depth-surge-3d)).
