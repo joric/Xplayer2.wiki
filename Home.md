@@ -58,7 +58,7 @@ You can run it with all the messages to build manually, from VSCode terminal:
 ./gradlew :app:assembleDebug --stacktrace
 ```
 
-To build releases on GitHub with actions you would need secrets (you don't need a Play Store account).
+To build releases on GitHub with actions you would need secrets to sign the build (you don't need a Play Store account).
 ```
 ANDROID_KEYSTORE_BASE64
 ANDROID_KEYSTORE_PASSWORD
