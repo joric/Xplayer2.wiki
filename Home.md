@@ -1,4 +1,4 @@
-Welcome to the Xplayer2 wiki! This is the a wiki about [XPlayer2](https://github.com/Xandir150/Xplayer2/) fork for Android TV that supports D-Pad.
+Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir150/Xplayer2/) fork for Android TV. I use it with RayNeo Pocket TV and VITURE One Lite.
 
 * Related Issue: https://github.com/Xandir150/Xplayer2/issues/8
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
