@@ -79,12 +79,9 @@ VITURE SDK supports 2D/3D switching. You don't have to download the latest one, 
 Read the documentation on how to implement 2D/3D switching in your project. It's pretty easy. The call you want is:
 
 ```java
-binding.switch3d.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
-    @Override
-    public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
-        if (mSdkInitSuccess == Constants.ERROR_INIT_SUCCESS) {
-            mArManager.set3D(b);
-        }
+public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
+    if (mSdkInitSuccess == Constants.ERROR_INIT_SUCCESS) {
+        mArManager.set3D(b);
     }
-});
+}
 ```
