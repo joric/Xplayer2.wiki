@@ -4,8 +4,6 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
-## Picture
-
 ![xplayer2](https://github.com/user-attachments/assets/3fa3f630-3b8c-4182-b0cc-233d9388af0e)
 <br>_Besides OU-SBS conversion, XPlayer2 also supports clipped letterboxed OU videos (Shift button to fix the image)._
 
