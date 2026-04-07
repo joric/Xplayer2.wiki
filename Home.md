@@ -113,8 +113,8 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 * [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) - plays OU as SBS, a lot of formats and buttons, but no keyboard support at all, made with Unity.
 * [MPV](https://github.com/mpv-android/mpv-android/releases) - libmpv-based barebone player, can convert OU to SBS with some tinkering.
 
-<details>
-<summary>MPV Settings (click to expand)</summary>
+<details><summary>MPV Settings (click to expand)</summary>
+
 
 Add this to mpv.conf (extended settings menu) for OU to SBS conversion:
 ```sh
