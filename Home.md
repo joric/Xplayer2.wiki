@@ -66,3 +66,15 @@ To generate a key:
 Then Base64 it with `base64 -w0 my-release-keystore.jks` and use as BASE64 secret.
 Keystore and key passwords are matching. key alias is in keytool parameters.
 Then use repository settings to add secrets. Then just git tag v1.0.6-dev && git push origin --tags.
+
+## VITURE
+
+Figures even the older SDK supported 2D/3D switching. Redistribution terms are 
+
+* https://first.viture.com/developer/viture-sdk-for-android
+* https://www.viture.com/developer
+
+Direct links (1.0.1 should be enough for 2D/3D switching, according to documentation):
+
+* https://static.viture.dev/external-file/sdk/viture_one_android_sdk_1.0.1.tar.xz
+
