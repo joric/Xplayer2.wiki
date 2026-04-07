@@ -99,4 +99,4 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 
 ## References
 
-* Realtime 3D conversion:  ([2D-to-3D-SBS-Converter](https://github.com/PointerSoftware/2D-to-3D-SBS-Converter.git), [Deep3D](https://replicate.com/lucataco/deep3d?input=docker), [Depth Surge 3D](https://github.com/Tok/depth-surge-3d)).
+* Realtime 3D conversion: [2D-to-3D-SBS-Converter](https://github.com/PointerSoftware/2D-to-3D-SBS-Converter.git), [Deep3D](https://replicate.com/lucataco/deep3d?input=docker), [Depth Surge 3D](https://github.com/Tok/depth-surge-3d)
