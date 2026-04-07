@@ -126,7 +126,7 @@ It also supports shaders in mpv.conf, like this:
 ```sh
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/files/test.glsl"
 ```
-Shader file (you would need ADB to push it to the accessible path:
+Example glsl file (you would need ADB to push it to the accessible path:
 ```glsl
 //!HOOK MAIN
 //!BIND HOOKED
