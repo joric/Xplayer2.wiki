@@ -4,17 +4,17 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
-## Pictures
-
-![Screenshot 2026-04-07 143956](https://github.com/user-attachments/assets/d0419b50-cc78-4cd7-b9de-c078cfdb5b54)
-<br>_Besides OU-SBS conversion, XPlayer2 also supports outer-clipped letterbox OU videos (Shift button to fix the image)._
-
 ## TODO
 
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
 * Show 3D movies as 2D (currently button only toggles hardware 3D mode for the VITURE glasses).
 * 3D UI support in 3D mode (double seekbar, all the buttons and everything).
 * Immersive 3D support maybe, e.g. via https://github.com/PointerSoftware/2D-to-3D-SBS-Converter
+
+## Pictures
+
+![Screenshot 2026-04-07 143956](https://github.com/user-attachments/assets/d0419b50-cc78-4cd7-b9de-c078cfdb5b54)
+<br>_Besides OU-SBS conversion, XPlayer2 also supports outer-clipped letterbox OU videos (Shift button to fix the image)._
 
 ## Building
 
