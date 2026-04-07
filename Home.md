@@ -84,8 +84,10 @@ public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
 
 ## Other players
 
-XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion. There are other players worth noticing:
+XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion. Other players worth noticing:
 
+* [KODI](https://kodi.tv) - can't convert OU to SBS on Android. Supports medialibrary via TVDB v4 scraper, good TV support. 
+* [NOVA Video Player](https://play.google.com/store/apps/details?id=org.courville.nova&hl=en) - SBS only, scraper may be blocked, but good player (letterbox frame is really black, not overexposed as on KODI)
 * [DDDPlayer](https://github.com/usmanec/dddplayer) - plays OU, primitive, made for fisheye Cardboard VR, open source
 * [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) - plays OU, grey frame around the screen, no seeking with keyboard
 * [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) a lot of input formats but no keyboard support at all, made with Unity
