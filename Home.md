@@ -4,6 +4,8 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
+This build adds keyboard support, because it was impossible to use it on Android TV devices without a pointer.
+
 ## TODO
 
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
