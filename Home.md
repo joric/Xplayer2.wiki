@@ -80,9 +80,9 @@ Then use repository settings to add secrets. Then just use tags to publish:
 
 ## VITURE
 
-Latest [release](https://github.com/joric/Xplayer2/releases) implements hardware 2D/3D switching. I used 1.0.7 SDK (1.0.1 crashes, newer SDKs want emails):
+Latest [release](https://github.com/joric/Xplayer2/releases) implements hardware 2D/3D switching. I used 1.0.7 SDK (1.0.1 crashes, newer SDKs collect information):
 
-* https://first.viture.com/developer/viture-sdk-for-android (old SDKs: 1.0.1 and 1.0.7)
+* https://first.viture.com/developer/viture-sdk-for-android (1.0.7)
 * https://www.viture.com/developer (new SDK, wants email)
 * https://static.viture.dev/external-file/sdk/viture_android_sdk_v1.0.7.tar.xz (direct link)
 
