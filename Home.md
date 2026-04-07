@@ -8,7 +8,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
 * Show 3d movies as 2d (currently button only toggles hardware 3d mode for the VITURE glasses).
-* 3d UI support in 3d mode (double seekbar, all the buttons and everything).
+* 3d UI support in 3d mode (double seekbar, duplicate buttons and everything).
 * Real-time 2d to 3d conversion, a-la Immersive 3D.
 
 ## Pictures
