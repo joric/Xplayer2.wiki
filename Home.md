@@ -82,7 +82,7 @@ public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
 }
 ```
 
-## Other players
+## Alternatives
 
 XPlayer2 is essentially the only good open-source Android player with OU-SBS conversion. Other players worth noticing:
 
