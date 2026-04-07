@@ -100,7 +100,7 @@ public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
 
 XPlayer2 is essentially the only good open-source Android TV player with OU-SBS conversion. Other players worth noticing:
 
-* [NOVA](https://play.google.com/store/apps/details?id=org.courville.nova&hl=en) - SBS only, great menu, sound boost, best player (letterbox frame in 3D is pitch black, not overexposed as on KODI).
+* [NOVA](https://play.google.com/store/apps/details?id=org.courville.nova&hl=en) - SBS only, great OSD, sound boost, best player (letterbox frame in 3D is pitch black, not overexposed as on KODI).
 * [KODI](https://kodi.tv) - SBS only (on Android). Can show 3D as 2D. Working TVDB v4 scraper, sound boost, excellent keyboard support. 
 * [VLC](https://www.videolan.org/) - SBS only, classic and very popular player, generally not recommended, because there is NOVA and KODI.
 * [DDDPlayer](https://github.com/usmanec/dddplayer) - can play OU as SBS, very simple, made for Cardboard VR (fisheye by default), open source.
