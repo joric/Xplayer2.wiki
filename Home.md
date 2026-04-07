@@ -8,6 +8,9 @@ XPlayer2 is essentially the only good open-source Android player with OU-SBS con
 
 Besides simple OU-SBS conversion, XPlayer2 also supports clipped letterboxed OU videos (use Shift button to fix the image).
 
+![xplayer2](https://github.com/user-attachments/assets/3fa3f630-3b8c-4182-b0cc-233d9388af0e)
+
+
 ## TODO
 
 * Use exclusively Leanback views maybe? Pretty sure you can navigate between views without keycode handlers.
