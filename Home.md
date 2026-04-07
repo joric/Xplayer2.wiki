@@ -67,6 +67,7 @@ ANDROID_KEY_PASSWORD
 ```
 
 To generate a key:
+
 `keytool -genkey -v -keystore my-release-keystore.jks -alias key-alias -keyalg RSA -keysize 2048 -validity 100000`
 
 Then Base64 it with `base64 -w0 my-release-keystore.jks` and use as BASE64 secret.
