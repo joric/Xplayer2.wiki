@@ -91,5 +91,5 @@ XPlayer2 is essentially the only good open-source Android player with OU-SBS con
 * [VLC](https://www.videolan.org/) - SBS only, classic and very popular player, not recommended for 3D, because there is NOVA and KODI.
 * [DDDPlayer](https://github.com/usmanec/dddplayer) - plays OU, primitive, made for Cardboard VR (fisheye by default), open source.
 * [DiME 3D Player](https://dime-3d-player.ru.uptodown.com/android) - plays OU, grey frame around the screen, no seeking with keyboard
-* [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) a lot of input formats but no keyboard support at all, made with Unity
-* [iPlay VR Player](https://play.google.com/store/apps/details?id=com.panagola.app.iplay) - SBS only, no keyboard support
+* [VaR's VR Video Player](https://play.google.com/store/apps/details?id=com.abg.VRVideoPlayer) a lot of input formats but no keyboard support at all, made with Unity.
+* [iPlay VR Player](https://play.google.com/store/apps/details?id=com.panagola.app.iplay) - SBS only, no keyboard support.
