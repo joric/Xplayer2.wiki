@@ -39,7 +39,6 @@ sudo apt install openjdk-17-jdk -y
 sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0" "ndk;27.0.12077973" "emulator"
 sdkmanager --licenses
 cd ~/Xplayer2/
-code .
 ```
 </details>
 
@@ -51,7 +50,7 @@ Add this to Windows ~/.wslconfig to see emulator adb over network:
 networkingMode=mirrored
 ```
 
-`code.` in WSL prompt installs VS Studio. Then install Android Launcher and use Ctrl+Shift+P, `Run & Stream Logs`.
+Install visual studio using `code .` in WSL console. Then install Android Launcher extension and use Ctrl+Shift+P, `Run & Stream Logs`.
 
 You can run it with all the messages to build manually, from VSCode terminal:
 
