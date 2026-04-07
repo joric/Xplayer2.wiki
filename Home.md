@@ -70,7 +70,7 @@ Then use repository settings to add secrets. Then just use tags to publish:
 
 ## VITURE
 
-VITURE SDK supports 2D/3D switching. You don't have to download the latest one, 1.0.1 seems buggy, 1.0.7 is good:
+VITURE SDK supports 2D/3D switching. You don't have to download the latest one, 1.0.1 crashed, 1.0.7 is good:
 
 * https://static.viture.dev/external-file/sdk/viture_android_sdk_v1.0.7.tar.xz (direct link)
 * https://first.viture.com/developer/viture-sdk-for-android (old SDK)
