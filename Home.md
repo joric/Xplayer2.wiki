@@ -115,7 +115,7 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 
 <details><summary>MPV Settings (click to expand)</summary>
 
-It supports shaders in mpv.conf (extended settings menu), like this:
+It supports shaders in `mpv.conf` (see extended settings menu), like this:
 ```sh
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/files/test.glsl"
 ```
@@ -135,7 +135,9 @@ vec4 hook() {
     }
 }
 ```
-But they are somehow slower than vf filters so use vf filters instead. They say vf filters work on GPU:
+But they are somehow slower than vf filters so just use vf filters instead. They say vf filters work on GPU:
+
+* `mpv.conf`:
 
 ```sh
 hwdec=mediacodec
