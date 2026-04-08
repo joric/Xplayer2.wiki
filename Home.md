@@ -115,7 +115,7 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 
 <details><summary>MPV Settings (click to expand)</summary>
 
-It supports shaders in `mpv.conf` (it can be edited in the extended settings menu), like this:
+It supports shaders in `mpv.conf` (it can be edited in the extended settings menu), add this line:
 ```sh
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/sbs.glsl"
 ```
