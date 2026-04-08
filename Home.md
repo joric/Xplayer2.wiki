@@ -8,7 +8,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 
 This fork originated from keypad support, because it's the primary (and sometimes only) input method on a TV.
 
-* Added leanback support and LEANBACK_LAUNCHER to intent section of the manifest (Android TV compatibility).
+* Added leanback feature to tags and leanback launcher to intent section of the manifest (Android TV compatibility).
 * Keypad support in tabs and playback, center button toggles UI, back button hides UI, Left/Right rewinds video.
 * Added 2D/3D button to toggle video modes for the connected VITURE glasses.
 
