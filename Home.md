@@ -9,7 +9,7 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 * Modified manifest, added leanback feature and leanback launcher intent to show up on all Android TV devices.
 * Added keypad support for tabs and player, Center toggles UI, Back hides UI, Left/Right rewinds video.
-* Added 2D/3D button to toggle hardware video modes for the connected VITURE glasses.
+* Added 2D/3D button to toggle hardware video modes for the connected glasses.
 
 ## TODO
 
