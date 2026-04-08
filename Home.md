@@ -10,7 +10,7 @@ This fork originated from D-pad support, because it's the primary (and sometimes
 
 * Show 3d movies as 2d (currently button only toggles hardware 3d mode for the VITURE glasses).
 * 3d UI support in 3d mode (double seekbar, duplicate buttons and everything).
-* Fix network UI and samba network browser, it doesn't seem to work now.
+* Fix network UI and samba network browser, it doesn't seem to work properly.
 * Real-time 2d to 3d conversion, a-la Immersive 3D.
 
 ## Pictures
