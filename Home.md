@@ -135,7 +135,7 @@ vec4 hook() {
     }
 }
 ```
-But they are somehow slower than vf filters (the player is not fast overall). They say vf filters work on GPU. Add this to `mpv.conf`:
+But they are somehow slower than vf filters, filters also work on GPU (the player is not fast overall). Add this to `mpv.conf`:
 
 ```sh
 hwdec=mediacodec
