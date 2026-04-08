@@ -7,7 +7,7 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 ## Changes
 
-* Added leanback feature to tags and leanback launcher to intent section of the manifest (Android TV compatibility).
+* Modified manifest, added leanback feature to tags and leanback launcher to intents (Android TV compatibility).
 * Keypad support in tabs and playback, center button toggles UI, back button hides UI, Left/Right rewinds video.
 * Added 2D/3D button to toggle hardware video modes for the connected glasses.
 
