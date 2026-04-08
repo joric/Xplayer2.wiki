@@ -4,7 +4,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
-This build started from keyboard support, because it was borderline impossible to use a pointer-only app on Android TV.
+This fork originated from the keyboard support, because it was borderline impossible to use a pointer-only app on Android TV.
 
 ## TODO
 
