@@ -4,7 +4,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
-This fork originated due to D-pad support, because it's the primary (and sometimes only) input method on a TV.
+This fork originated to improve D-pad support, because it's the primary (and sometimes only) input method on a TV.
 
 ## TODO
 
