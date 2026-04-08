@@ -139,8 +139,7 @@ But they are somehow slower than vf filters so just use vf filters instead. They
 
 ```sh
 hwdec=mediacodec
-vf=stereo3d=abl:sbsl
-video-aspect-override=0.5
+vf=stereo3d=abl:sbsl,setdar=1920/1080
 ```
 </details>
 
