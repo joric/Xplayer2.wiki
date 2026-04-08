@@ -78,7 +78,7 @@ To generate a key:
 `keytool -genkey -v -keystore my-release-keystore.jks -alias key-alias -keyalg RSA -keysize 2048 -validity 100000`
 
 Then Base64 it with `base64 -w0 my-release-keystore.jks` and use as BASE64 secret.
-Keystore and key passwords are matching. key alias is in keytool parameters.
+Keystore and key passwords are matching. The key alias is in keytool parameters.
 Then use repository settings to add secrets. Then just use tags to publish:
 
 `git tag v1.0.6-dev && git push origin --tags`
