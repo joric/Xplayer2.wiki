@@ -79,7 +79,7 @@ To generate a key:
 
 Then Base64 it with `base64 -w0 my-release-keystore.jks` and use as BASE64 secret.
 Keystore and key passwords are matching. The key alias is set in keytool parameters.
-Then use repository settings to add secrets. Then just use tags to publish:
+Then use GitHub repository settings to add secrets. Then just use tags to publish:
 
 `git tag v1.0.6-dev && git push origin --tags`
 
