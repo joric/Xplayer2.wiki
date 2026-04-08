@@ -1,7 +1,5 @@
 Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir150/Xplayer2/) fork for Android TV. I use it with RayNeo Pocket TV and VITURE One Lite.
 
-* Related Issue: https://github.com/Xandir150/Xplayer2/issues/8
-* Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
 This fork originated from keypad support, because it's the primary (and sometimes only) input method on a TV.
@@ -156,4 +154,6 @@ RayNeo Pocket TV supports Air Mouse (in the accessibility settings) but it's bor
 ## References
 
 * Original repository: https://github.com/Xandir150/Xplayer2
+* Related Issue: https://github.com/Xandir150/Xplayer2/issues/8
+* Staging tree: https://github.com/joric/Xplayer2/tree/android-tv
 * Realtime 3D conversion (could try that later): [2D-to-3D-SBS-Converter](https://github.com/PointerSoftware/2D-to-3D-SBS-Converter.git), [Deep3D](https://replicate.com/lucataco/deep3d?input=docker), [Depth Surge 3D](https://github.com/Tok/depth-surge-3d), [Owl3D](https://www.owl3d.com/)
