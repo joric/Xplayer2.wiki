@@ -5,6 +5,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 * Binary releases: https://github.com/joric/Xplayer2/releases
 
 This fork originated from the keyboard support, because it's the primary (and sometimes only) input method on a TV.
+RayNeo Pocket TV supports Air Mouse (in the accessibility settings) but it's borderline impossible to use and it switches off when it's needed the most, on the virtual keyboard. You could try installing "LeanKey Keyboard" or "Mouse Keyboard for Android TV" to fix that behaviour.
 
 ## TODO
 
