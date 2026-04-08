@@ -10,13 +10,13 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 * Added leanback feature to tags and leanback launcher to intent section of the manifest (Android TV compatibility).
 * Keypad support in tabs and playback, center button toggles UI, back button hides UI, Left/Right rewinds video.
-* Real-time 2d to 3d conversion, as in Immersive 3D.
+* Added 2D/3D button to toggle hardware video modes for the connected glasses.
 
 ## TODO
 
 * Show 3d movies as 2d (currently button only toggles hardware 3d mode for the VITURE glasses).
 * 3d UI support in 3d mode (double seekbar, duplicate buttons and everything).
-* Fix smb network (doesn't seem to work now), add deletion for smb entries.
+* Real-time 2d to 3d conversion, as in Immersive 3D.
 
 ## Pictures
 
