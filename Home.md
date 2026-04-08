@@ -91,7 +91,7 @@ Latest [release](https://github.com/joric/Xplayer2/releases) implements hardware
 * https://first.viture.com/developer/viture-sdk-for-android (old SDKs)
 * https://www.viture.com/developer (new SDK, collects emails)
 
-Read the documentation on how to implement 2D/3D switching in your project. It's pretty easy. The call you want is:
+Read the documentation on how to implement 2D/3D switching in your project. It's pretty easy. The call in question is:
 
 ```java
 public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
