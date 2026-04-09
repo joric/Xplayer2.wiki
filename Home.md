@@ -146,7 +146,7 @@ vec4 hook() {
 }
 ```
 
-Or use ffmpeg filters, (shaders are somehow slower than filters, the player is not fast overall). Add this to `mpv.conf`:
+Or use ffmpeg filters (shaders are somehow slower than filters). Add this to `mpv.conf`:
 
 ```sh
 hwdec=mediacodec
