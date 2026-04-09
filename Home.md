@@ -35,7 +35,8 @@ sudo apt install unzip
 unzip commandlinetools-linux-*.zip -d cmdline-tools
 mv cmdline-tools/cmdline-tools cmdline-tools/latest
 echo 'export ANDROID_HOME=$HOME/Android' >> ~/.bashrc
-echo 'export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator' >> ~/.bashrc
+echo 'export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin' >> ~/.bashrc
+echo 'export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator' >> ~/.bashrc
 source ~/.bashrc 
 sudo apt install openjdk-17-jdk -y
 sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0" "ndk;27.0.12077973" "emulator"
