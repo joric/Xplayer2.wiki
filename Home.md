@@ -145,6 +145,8 @@ vec4 hook() {
     }
 }
 ```
+(Use `adb push sbs.glsl /storage/emulated/0/Android/media/is.xyz.mpv/`)
+
 Shaders are somehow slower than vf gpu-accelerated filters (the player is not fast overall). Add this to `mpv.conf`:
 
 ```sh
