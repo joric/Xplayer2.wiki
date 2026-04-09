@@ -61,6 +61,12 @@ Add this to Windows ~/.wslconfig to see emulator adb over network:
 networkingMode=mirrored
 ```
 
+If you use CX file manager, use this command to grant file permissions:
+
+```sh
+adb shell appops set com.cxinventor.file.explorer MANAGE_EXTERNAL_STORAGE allow
+```
+
 Install VSCode using `code .` in WSL console. Install Android Launcher extension and use Ctrl+Shift+P, `Run & Stream Logs`.
 
 You can run it with all the messages to build manually, from VSCode terminal:
