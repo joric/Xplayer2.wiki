@@ -61,7 +61,7 @@ Add this to Windows ~/.wslconfig to see emulator adb over network:
 networkingMode=mirrored
 ```
 
-If you use CX file manager, use this command to grant file permissions:
+If you're using CX file manager with the player, use this command to grant file permissions:
 
 ```sh
 adb shell appops set com.cxinventor.file.explorer MANAGE_EXTERNAL_STORAGE allow
