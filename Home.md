@@ -146,7 +146,7 @@ vec4 hook() {
 }
 ```
 
-Shaders are somehow slower than vf gpu-accelerated filters (the player is not fast overall). Add this to `mpv.conf`:
+Shaders are somehow slower than gpu-accelerated filters (the player is not fast overall). Add this to `mpv.conf`:
 
 ```sh
 hwdec=mediacodec
