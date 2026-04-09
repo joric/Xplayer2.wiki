@@ -61,13 +61,13 @@ Add this to Windows ~/.wslconfig to see emulator adb over network:
 networkingMode=mirrored
 ```
 
+Use `adb logcat` to view emulator logs. It should work immediately, if emulator is the only connected device.
+
 If you're using CX file manager with the player, use this command to grant file permissions:
 
 ```sh
 adb shell appops set com.cxinventor.file.explorer MANAGE_EXTERNAL_STORAGE allow
 ```
-
-Use `adb logcat` to view emulator logs.
 
 Install VSCode using `code .` in WSL console. Install Android Launcher extension and use Ctrl+Shift+P, `Run & Stream Logs`.
 
