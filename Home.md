@@ -26,9 +26,6 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in paths.
 
-<details>
-<summary>Installation log (click to expand)</summary>
-
 ```sh
 wsl --install -d Ubuntu --location E:\WSL\Ubuntu
 sudo apt update
@@ -51,7 +48,6 @@ tar -xf viture_sdk.tar.xz
 mkdir -p app/libs
 cp aar/VITURE-SDK-1.0.7.aar app/libs/
 ```
-</details>
 
 Use emulator on Windows from Android Studo -> More Actions -> Virtual Device Manager -> Create Device -> Google TV (Android 12).
 Add this to Windows ~/.wslconfig to see emulator adb over network:
