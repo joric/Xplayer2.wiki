@@ -129,7 +129,7 @@ It supports shaders in `mpv.conf` (it can be edited in the extended settings men
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/sbs.glsl"
 aspect-ratio-override=0.5
 ```
-Example `sbs.glsl` file (you would need ADB to push it to the application-readable path:
+Example `sbs.glsl` file (use `adb push sbs.glsl /storage/emulated/0/Android/media/is.xyz.mpv/`):
 ```glsl
 //!HOOK MAIN
 //!BIND HOOKED
@@ -145,7 +145,6 @@ vec4 hook() {
     }
 }
 ```
-(Use `adb push sbs.glsl /storage/emulated/0/Android/media/is.xyz.mpv/`)
 
 Shaders are somehow slower than vf gpu-accelerated filters (the player is not fast overall). Add this to `mpv.conf`:
 
