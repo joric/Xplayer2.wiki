@@ -92,6 +92,8 @@ Then use GitHub repository settings to add secrets. Then just use tags to publis
 
 `git tag v1.0.6-dev && git push origin --tags`
 
+Or you can simply create a new release with the corresponding tag, action will run and attach an apk to it.
+
 ## VITURE
 
 Latest [release](https://github.com/joric/Xplayer2/releases) implements hardware 2D/3D switching. I used 1.0.7 SDK (1.0.1 crashes, newest SDK doesn't have JNI bindings):
