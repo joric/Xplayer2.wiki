@@ -24,6 +24,8 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 ## Building
 
+### Linux
+
 I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in paths.
 
 ```sh
@@ -73,6 +75,27 @@ You can run it with all the messages to build manually, from VSCode terminal:
 ```sh
 ./gradlew :app:assembleDebug --stacktrace
 ```
+
+### Windows
+
+About the same, but you use
+
+```cmd
+gradlew.bat assembleDebug
+```
+Before that, add `local.properties` file to the root of the project, e.g.
+
+```ini
+sdk.dir=C:\\Users\\user\\AppData\\Local\\Android\\Sdk
+```
+
+If you forgot to clone the submodules, use:
+
+```cmd
+git submodule update --init --recursive
+```
+
+## Releases
 
 To build releases on GitHub with actions you would need secrets to sign the build (you don't need a Play Store account).
 ```
