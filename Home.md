@@ -14,7 +14,7 @@ This fork originated from keypad support, because it's the primary (and sometime
 ## TODO
 
 * Show 3d movies as 2d (currently button only toggles hardware 3d mode for the VITURE glasses).
-* 3d UI support in 3d mode (double seekbar, duplicate buttons and everything).
+* 3d UI support in SBS mode (double seekbar, duplicate buttons and everything).
 * Real-time 2d to 3d conversion with depth estimation as in Immersive 3D.
 
 ## Pictures
