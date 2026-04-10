@@ -78,7 +78,7 @@ You can run it with all the messages to build manually, from VSCode terminal:
 
 ### Windows
 
-This project is not Windows compatible for some reason and it uses ffmpeg and media3 as submodules, though they could be just referenced and built via Android SDK. You can use Android Studio, it launches emulator naturally. If you forgot to clone the submodules, use:
+This project is not Windows compatible for some reason and it uses ffmpeg and media3 as submodules, though they could be just referenced and built via Android SDK. If you forgot to clone the submodules, use:
 
 ```cmd
 git submodule update --init --recursive
@@ -90,7 +90,7 @@ Do not use local properties (path issues), add Android SDK to environment variab
 setx ANDROID_SDK_ROOT "C:\Users\<your_user>\AppData\Local\Android\Sdk"
 ```
 
-If you manage to make a project that builds for Windows, you can use:
+You can use Android Studio, it launches emulator naturally. If you manage to make a project that builds for Windows, you can use:
 
 ```cmd
 gradlew.bat assembleDebug
