@@ -84,10 +84,11 @@ This project is not Windows compatible for some reason and it uses ffmpeg and me
 gradlew.bat assembleDebug
 gradlew.bat installDebug && adb shell am start -n com.XXX.YYY/.MainActivity
 ```
-Before that, add `local.properties` file to the root of the project, e.g.
 
-```ini
-sdk.dir=C:\\Users\\user\\AppData\\Local\\Android\\Sdk
+Add Android SDK to environment variables (needs restarting Android Studio):
+
+```cmd
+setx ANDROID_SDK_ROOT "C:\Users\<your_user>\AppData\Local\Android\Sdk"
 ```
 
 If you forgot to clone the submodules, use:
