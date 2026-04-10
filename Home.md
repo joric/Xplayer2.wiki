@@ -90,7 +90,7 @@ Do not use local properties (path issues), add Android SDK to environment variab
 setx ANDROID_SDK_ROOT "C:\Users\<your_user>\AppData\Local\Android\Sdk"
 ```
 
-You can use Android Studio, it launches emulator naturally. If you manage to make a project that builds for Windows, you can use:
+Android Studio launches emulator naturally. If you manage to make a project that builds for Windows, you can use:
 
 ```cmd
 gradlew.bat assembleDebug
