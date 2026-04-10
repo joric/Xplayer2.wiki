@@ -157,7 +157,7 @@ vf=stereo3d=abl:sbsl,setdar=16/9
 
 ## Air Mouse
 
-RayNeo Pocket TV (armeabi-v7a) supports Air Mouse (in the accessibility settings) but it's borderline impossible to use and it switches off when it's needed the most, on the virtual keyboard. You could try installing "LeanKey Keyboard" or "Mouse Keyboard for Android TV" to fix that behaviour.
+RayNeo Pocket TV (armeabi-v7a) supports Air Mouse (in the accessibility settings) but it's borderline impossible to use and it switches off when it's needed the most, on the virtual keyboard. You could try "LeanKey Keyboard", maybe it helps.
 
 ## References
 
