@@ -131,7 +131,7 @@ Supports shaders in `mpv.conf` (can be edited in the extended settings menu), ad
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/sbs.glsl"
 aspect-ratio-override=0.5
 ```
-Example `sbs.glsl` file (use `adb push sbs.glsl /storage/emulated/0/Android/media/is.xyz.mpv/`, it's the only readable location):
+Example `sbs.glsl` file (use `adb push sbs.glsl /storage/emulated/0/Android/media/is.xyz.mpv/`, the only readable dir):
 ```glsl
 //!HOOK MAIN
 //!BIND HOOKED
