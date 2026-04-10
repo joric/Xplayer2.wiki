@@ -19,7 +19,7 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 ## Pictures
 
-![Screenshot 2026-04-07 143956](https://github.com/user-attachments/assets/d0419b50-cc78-4cd7-b9de-c078cfdb5b54)
+![Screenshot 2026-04-10 072710](https://github.com/user-attachments/assets/b55eebce-5b4d-4c5e-a097-0515dd53350d)
 <br>_Besides OU-SBS conversion, XPlayer2 also supports outer-clipped letterbox OU videos (Shift button to fix the image)._
 
 ## Building
