@@ -26,7 +26,7 @@ This fork originated from keypad support, because it's the primary (and sometime
 
 ### Linux
 
-I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with gradle and backslashes in paths.
+I use WSL2 (Ubuntu) on Windows. Real Windows has multiple issues with submodules and backslashes in paths.
 
 ```sh
 wsl --install -d Ubuntu --location E:\WSL\Ubuntu
