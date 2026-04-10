@@ -84,7 +84,7 @@ This project is not Windows compatible for some reason and it uses ffmpeg and me
 git submodule update --init --recursive
 ```
 
-Do not use local properties, better add Android SDK to environment variables (needs restarting Android Studio):
+Do not use local properties (many issues), add Android SDK to environment variables (needs restarting Android Studio):
 
 ```cmd
 setx ANDROID_SDK_ROOT "C:\Users\<your_user>\AppData\Local\Android\Sdk"
