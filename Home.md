@@ -78,7 +78,7 @@ You can run it with all the messages to build manually, from VSCode terminal:
 
 ### Windows
 
-About the same, but you use
+This project is not Windows compatible for some reason and it uses ffmpeg and media3 as submodules, though they could be just referenced and built via Android SDK. But if you manage to make a project that builds for Windows, it's about the same, you use:
 
 ```cmd
 gradlew.bat assembleDebug
