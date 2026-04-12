@@ -164,7 +164,7 @@ hwdec=mediacodec
 vf=stereo3d=abl:sbsl,setdar=16/9
 ```
 
-It also supports shaders, you need to load a shader file:
+It also supports shaders, you have to load a shader file:
 
 ```sh
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/sbs.glsl"
