@@ -151,7 +151,7 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 
 ## MPV Settings
 
-MPV uses `mpv.conf` (can be edited in the extended settings menu), simply add this:
+MPV uses `mpv.conf` (can be edited in the extended settings menu). To convert OU to SBS simply add this:
 
 ```sh
 vf=stereo3d=abl:sbsl
