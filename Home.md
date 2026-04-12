@@ -151,12 +151,28 @@ XPlayer2 is essentially the only good open-source Android TV player with OU-SBS 
 
 ## MPV Settings
 
-Supports shaders in `mpv.conf` (can be edited in the extended settings menu), add this line:
+Supports settings in `mpv.conf` (can be edited in the extended settings menu), simply add this:
+
+```sh
+vf=stereo3d=abl:sbsl
+```
+
+To use hardware decoding and custom aspect ratio:
+
+```sh
+hwdec=mediacodec
+vf=stereo3d=abl:sbsl,setdar=16/9
+```
+
+It also supports shaders, you need to load a shader file:
+
 ```sh
 glsl-shaders="/storage/emulated/0/Android/media/is.xyz.mpv/sbs.glsl"
 aspect-ratio-override=0.5
 ```
+
 Example `sbs.glsl` file (use `adb push sbs.glsl /storage/emulated/0/Android/media/is.xyz.mpv/`, the only readable dir):
+
 ```glsl
 //!HOOK MAIN
 //!BIND HOOKED
@@ -173,12 +189,7 @@ vec4 hook() {
 }
 ```
 
-Or use ffmpeg filters (shaders are somehow slower than filters). Add this to `mpv.conf`:
-
-```sh
-hwdec=mediacodec
-vf=stereo3d=abl:sbsl,setdar=16/9
-```
+You can also write your own shaders, like 360 panoramas and all and even script them.
 
 ## Air Mouse
 
