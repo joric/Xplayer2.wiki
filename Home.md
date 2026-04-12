@@ -189,7 +189,7 @@ vec4 hook() {
 }
 ```
 
-You can also write your own shaders, like 360 panoramas, but there's no variable binding to shortcuts.
+You can also write your own shaders, like 360 panoramas, but there's no control and no variable binding.
 
 ## Air Mouse
 
