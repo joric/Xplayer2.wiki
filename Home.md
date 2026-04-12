@@ -189,7 +189,7 @@ vec4 hook() {
 }
 ```
 
-You can also write your own shaders, like 360 panoramas and all and even control them from D-Pad.
+You can also write your own shaders, like 360 panoramas, but you can't control them from D-Pad.
 
 ## Air Mouse
 
