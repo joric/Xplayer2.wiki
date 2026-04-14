@@ -193,7 +193,7 @@ You can also write your own shaders, like 360 panoramas, but there's no variable
 
 ## Air Mouse
 
-RayNeo Pocket TV (armeabi-v7a) supports Air Mouse (in the accessibility settings) but it's borderline impossible to use and when it's needed the most (on the virtual keyboard) it just switches off. Neither "LeanKey Keyboard" nor "Keyboard for Android TV" by NDC Solution (1.4.3.190711) fix this behavior.
+RayNeo Pocket TV (armeabi-v7a) supports Air Mouse (in the accessibility settings) but it's borderline impossible to use and it switches off when it's needed the most, during virtual keyboards. Neither "LeanKey Keyboard" nor "Keyboard for Android TV" by NDC Solution (1.4.3.190711) fix this behavior.
 
 ## References
 
