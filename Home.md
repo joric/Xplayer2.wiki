@@ -97,6 +97,24 @@ gradlew.bat assembleDebug
 gradlew.bat installDebug && adb shell am start -n com.your.project/.MainActivity
 ```
 
+To fix illegal unicode escape sequence on Windows, add this to the root `build.gradle.kts`:
+
+```kts
+subprojects {
+  tasks.withType<JavaCompile>().configureEach {
+    doFirst {
+      fileTree(rootDir).matching { include("**/build/generated/aidl_source_output_dir/**/*.java") }
+        .forEach {
+          val s = it.readText(); val r = s.replace('\\','/')
+          if (r != s) it.writeText(r)
+        }
+    }
+  }
+}
+```
+
+Then run it from the run menu, if it doesn't run, use the sync button in the build console.
+
 ## Releases
 
 To build releases on GitHub with actions you would need secrets to sign the build (you don't need a Play Store account).
