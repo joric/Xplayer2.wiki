@@ -113,7 +113,7 @@ subprojects {
 }
 ```
 
-Then run it from the run menu, if it doesn't run, use the sync button in the build console.
+You also would need to put `VITURE-SDK-1.0.7.aar` to app/libs. If the app doesn't run, use the sync button in the build console.
 
 ## Releases
 
@@ -154,7 +154,6 @@ public void onCheckedChanged(CompoundButton compoundButton, boolean b) {
     }
 }
 ```
-
 ## Alternatives
 
 XPlayer2 is essentially the only good open-source Android TV player with OU-SBS conversion. Other players worth noticing:
