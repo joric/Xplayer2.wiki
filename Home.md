@@ -78,7 +78,7 @@ You can run it with all the messages to build manually, from VSCode terminal:
 
 ### Windows
 
-This project is not Windows compatible for some reason and it uses ffmpeg and media3 as submodules, though they could be just referenced and built via Android SDK. If you forgot to clone the submodules, use:
+This project was not Windows compatible, because there was a conflict with Windows paths. It also uses submodules (ffmpeg/media3) for some reason, though they could be just referenced and built via Android SDK. If you forgot to clone the submodules, use:
 
 ```cmd
 git submodule update --init --recursive
