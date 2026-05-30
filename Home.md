@@ -2,6 +2,7 @@ Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir
 
 * Source code: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
+* Original issue: https://github.com/Xandir150/Xplayer2/issues/8
 
 This fork originated from keypad support, because it's the primary (and sometimes only) input method on a TV.
 
