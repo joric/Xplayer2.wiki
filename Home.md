@@ -1,5 +1,7 @@
 Welcome to the Xplayer2 wiki! This is about [XPlayer2](https://github.com/Xandir150/Xplayer2/) fork for Android TV. I use it with RayNeo Pocket TV and VITURE One Lite.
 
+**New!** The original repository has updated, now it supports everything and more, see https://github.com/Xandir150/Xplayer2/releases
+
 * Source code: https://github.com/joric/Xplayer2/tree/android-tv
 * Binary releases: https://github.com/joric/Xplayer2/releases
 * Original issue: https://github.com/Xandir150/Xplayer2/issues/8
